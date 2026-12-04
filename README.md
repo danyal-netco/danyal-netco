@@ -76,6 +76,27 @@ I focus on secure network infrastructure, reliable communication systems, and pr
 
 ## Featured Engineering Projects
 
+### 01. MikroTik Network Security & DDoS Mitigation
+
+Network security implementation and configuration assessment featuring stateful firewall policies, port scan detection, WireGuard VPN, policy-based routing, automated IP address-list management, and proposed multi-layer DDoS mitigation.
+
+**Technical Highlights:**
+
+- Stateful Firewall and Connection Tracking
+- Proposed DoS/DDoS Mitigation
+- TCP Port Scan Detection
+- IPv4 and IPv6 Security
+- WireGuard VPN and Split Tunneling
+- Advanced Routing, NAT and Mangle
+- RouterOS Scripting and Network Automation
+- Security Assessment and Hardening Recommendations
+
+**Technologies:** MikroTik RouterOS, WireGuard, Firewall RAW, Filter Rules, NAT, Mangle, PPPoE, Policy-Based Routing.
+
+[View Project](https://github.com/danyal-netco/mikrotik-network-security-wireguard)
+
+---
+
 ### 01. Issabel, Cisco & Panasonic PBX Integration
 
 Integration of Issabel IP-PBX with traditional Panasonic telephony infrastructure through a Cisco voice gateway.
